@@ -1,0 +1,17 @@
+
+{
+  "name": "browser-automation-topics",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright and TypeScript browser automation practice",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report reports/html"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
